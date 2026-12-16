@@ -31,3 +31,11 @@ std::filesystem::file_time_type FileNode::getLastModified() const {
 FileCategory FileNode::getCategory() const {
     return category;
 }
+
+void FileNode::setCategory(FileCategory category) {
+    this->category = category;
+}
+
+void FileNode::setRiskLevel(RiskLevel riskLevel) {
+    this->risklevel = riskLevel;
+}
