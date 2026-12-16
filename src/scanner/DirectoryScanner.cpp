@@ -1,4 +1,5 @@
 #include "scanner/DirectoryScanner.hpp"
+#include "analytics/FileClassifier.hpp"
 
 #include <iostream>
 #include <system_error>
@@ -32,6 +33,8 @@ void DirectoryScanner::scanFile(
     }
     
     FileNode file(entry.path(), size, lastModified);
+
+    file.setCategory(FileClassifier::classifyFile(file));
 
     directory.addFile(std::move(file));
 }
