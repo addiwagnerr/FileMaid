@@ -7,11 +7,13 @@ bash
 ``git clone git@github.com:addiwagnerr/FileMaid.git``
 ### Install CMAKE
 
-For Windows:
+<u>For Windows:</u>
+
 bash
 ``winget install Kitware.CMake``
 
-For macOS:
+<u>For macOS:</u>
+
 bash
 ``brew install cmake``
 
@@ -20,4 +22,4 @@ bash
 ``cmake -S . -B build | cmake --build build | ./build/FileMaid``
 
 ### The terminal will prompt to enter a file path from your computer
-## Happy storage cleaning!
+
