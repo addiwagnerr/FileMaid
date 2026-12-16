@@ -6,6 +6,9 @@ set(CMAKE_CXX_STANDARD 20)
 SET(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-add_executable(FileMaid src/main.cpp)
+add_executable(FileMaid 
+    src/main.cpp
+    src/models/FileNode.cpp
+    src/models/DirectoryNode.cpp)
 
 target_include_directories(FileMaid PRIVATE include)
