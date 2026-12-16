@@ -9,6 +9,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 add_executable(FileMaid 
     src/main.cpp
     src/models/FileNode.cpp
-    src/models/DirectoryNode.cpp)
+    src/models/DirectoryNode.cpp
+    src/scanner/DirectoryScanner.cpp)
 
 target_include_directories(FileMaid PRIVATE include)

@@ -12,5 +12,5 @@ enum class FileCategory {
     Application,
     System,
     Development,
-    Unkown
+    Unknown
 };
