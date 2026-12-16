@@ -11,6 +11,7 @@ add_executable(FileMaid
     src/models/FileNode.cpp
     src/models/DirectoryNode.cpp
     src/scanner/DirectoryScanner.cpp
-    src/analytics/FileClassifier.cpp)
+    src/analytics/FileClassifier.cpp
+    src/analytics/FileMaid.cpp)
 
 target_include_directories(FileMaid PRIVATE include)
