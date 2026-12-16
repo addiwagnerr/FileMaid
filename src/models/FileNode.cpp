@@ -17,7 +17,7 @@ std::filesystem::path FileNode::getFileName() const {
 }
 
 std::filesystem::path FileNode::getExtension() const {
-    return path.extension;
+    return path.extension();
 }
 
 std::uintmax_t FileNode::getSize() const {
