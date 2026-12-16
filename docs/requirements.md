@@ -25,3 +25,10 @@ Nonfunctional Requirements
 - Reliability - Continue operating when individual files become inaccessible
 - Portability - Support installation and operation on macOS and Windows
 
+Future Requirements
+ - Duplicate file detection through hashing
+ - Historical storage analysis
+ - Uninstalled application remnant detection 
+ - Interactive tree map 
+ - Developer-specific recommendations
+ - Custom cleanup rules
